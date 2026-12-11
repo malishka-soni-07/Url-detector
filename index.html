@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Detective | Cyber Safety Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">⌕</span> URL Detective</a>
+    <span class="tag">CYBER SECURITY • AWARENESS PROJECT</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PAUSE • CHECK • PROTECT</p>
+        <h1>Is this link<br><span>really safe?</span></h1>
+        <p class="intro">A simple URL structure checker that helps you spot common link-format mistakes before you click.</p>
+        <a class="hero-link" href="#checker">Check a URL <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a protected web link">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="lock-card"><div class="lock">▣</div><div class="address-line"></div><div class="address-line short"></div><div class="shield">✓</div></div>
+        <div class="floating f-one">HTTPS</div><div class="floating f-two">!</div>
+      </div>
+    </section>
+
+    <section class="checker-section" id="checker">
+      <div class="section-heading">
+        <p class="eyebrow">THE LINK CHECKER</p>
+        <h2>Let’s inspect your URL.</h2>
+        <p>Paste a web address below. The checker looks at its format and explains the ending.</p>
+      </div>
+      <div class="checker-card">
+        <label for="urlInput">Website URL</label>
+        <div class="input-row">
+          <input id="urlInput" type="text" placeholder="https://www.example.com" autocomplete="off">
+          <button id="checkBtn">Check link <span>→</span></button>
+        </div>
+        <p class="hint">Try: https://www.example.com • http://www.example.org • https://example.in</p>
+        <div id="result" class="result neutral" aria-live="polite">
+          <span class="result-icon">⌁</span>
+          <div><strong>Waiting for a URL</strong><p>Your result and explanation will appear here.</p></div>
+        </div>
+        <p class="disclaimer">Important: this is an educational format checker, not a malware scanner or a guarantee that a website is trustworthy.</p>
+      </div>
+    </section>
+
+    <section class="learn-section">
+      <div class="section-heading">
+        <p class="eyebrow">KNOW YOUR URL</p>
+        <h2>Read a web address, piece by piece.</h2>
+      </div>
+      <div class="url-breakdown">
+        <div class="sample-url"><span class="https">https://</span><span class="www">www.</span><span class="domain">example</span><span class="dot">.</span><span class="tld">com</span></div>
+        <div class="parts">
+          <article><b class="part-number">01</b><h3>Protocol</h3><p><b>https://</b> is the secure version of HTTP. This project flags anything other than the exact HTTPS prefix.</p></article>
+          <article><b class="part-number">02</b><h3>www</h3><p><b>www.</b> is a common subdomain. This checker expects it in the standard format, but real websites may work without it.</p></article>
+          <article><b class="part-number">03</b><h3>Domain name</h3><p><b>example</b> is the name chosen for the website. Check spelling carefully: look-alike names can be misleading.</p></article>
+          <article><b class="part-number">04</b><h3>Domain ending</h3><p><b>.com, .org, .in, .gov</b> give clues about the domain category or country code.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ending-section">
+      <div class="section-heading">
+        <p class="eyebrow">COMMON DOMAIN ENDINGS</p>
+        <h2>What does the ending tell us?</h2>
+      </div>
+      <div class="ending-grid">
+        <div class="ending-card"><span>.com</span><h3>Commercial</h3><p>Originally intended for commercial businesses. It is now used widely by many kinds of websites.</p></div>
+        <div class="ending-card"><span>.org</span><h3>Organization</h3><p>Often used by organizations, communities and non-profits. It is not proof of a charity.</p></div>
+        <div class="ending-card"><span>.in</span><h3>India</h3><p>India’s country-code domain ending. It does not automatically mean a site is government-run.</p></div>
+        <div class="ending-card"><span>.gov</span><h3>Government</h3><p>Used for eligible government entities. In India, official government sites commonly use .gov.in.</p></div>
+      </div>
+      <div class="safety-note"><span>✦</span><p><b>Remember:</b> HTTPS protects the connection in transit; it does not prove the website itself is honest. Never enter passwords, OTPs or bank details just because a link looks correct.</p></div>
+    </section>
+  </main>
+  <footer><span>URL DETECTIVE</span><span>Think before you click. Stay cyber-aware.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
